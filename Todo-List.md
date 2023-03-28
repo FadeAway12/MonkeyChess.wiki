@@ -1,5 +1,6 @@
 1. Opening Book & repetition into evaluation
-2. Improve evaluation function
-3. Quiescence search
-4. Transposition tables
+2. Edit piece square tables
+3. Improve evaluation function
+4. Quiescence search
+5. Transposition tables
 Add more later
